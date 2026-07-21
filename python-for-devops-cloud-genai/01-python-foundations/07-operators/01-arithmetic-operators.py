@@ -7,8 +7,8 @@ amount_payable = total - discount
 print("Total:", total)
 print("After Discount:", amount_payable)
 
-# Dicision / always returns a float even if the division is exact
-print(10 / 5)     # 5.0
+# Division / always returns a float even if the division is exact
+print(10 / 5)     # 2.0
 print(17 / 5)     # 3.4
 
 # Floor division // returns the quotient in whole numbers, discarding the fractional part

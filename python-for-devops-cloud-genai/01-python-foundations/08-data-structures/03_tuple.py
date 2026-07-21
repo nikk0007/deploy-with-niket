@@ -1,14 +1,12 @@
-# Section 3: TUPLE (tuple)
-# Scenario: data that should NEVER change at runtime,
-# like a database connection (host, port).
+# TUPLE (tuple)
 
-db_connection: tuple = ("prod-db.internal", 5432)
-http_response: tuple = (200, "OK")
-server_location: tuple = ("Mumbai", 19.0760, 72.8777)
+db_connection = ("prod-db.internal", 5432)
+http_response = (200, "OK")
+server_location = ("Mumbai", 19.0760, 72.8777)
 
-print(db_connection)
-print(http_response)
-print(server_location)
+print(f"Database Connection : {db_connection}")
+print(f"HTTP Response       : {http_response}")
+print(f"Server Location     : {server_location}")
 
 # Tuples are IMMUTABLE - "list" that can never be modified after creation.
 # Uncomment the next line to see the error this causes:
@@ -17,27 +15,26 @@ print(server_location)
 # ---------------------------------------------------------------
 # Unpacking - tuple's superpower
 # ---------------------------------------------------------------
+
 host, port = db_connection
-print(host)   # prod-db.internal
-print(port)   # 5432
+print(f"Host                : {host}")
+print(f"Port                : {port}")
 
 status_code, message = http_response
-print(status_code)   # 200
-print(message)       # OK
+print(f"Status Code         : {status_code}")
+print(f"Message             : {message}")
 
-# This pattern is very common in DevOps scripts: a function returns
-# multiple values as a tuple, and you unpack them directly.
 
 # ---------------------------------------------------------------
 # List vs Tuple - the rule
 # ---------------------------------------------------------------
-# Data that SHOULD change      -> list
+# Data that SHOULD change       -> list
 # Data that should NEVER change -> tuple
-#
-# Bonus: tuples are slightly faster in memory, and (unlike lists)
-# can be used as dictionary keys.
 
+# can be used as dictionary keys.
 location_cache = {
     server_location: "Primary data center"
 }
-print(location_cache[server_location])
+
+print(f"Location Cache      : {location_cache}")
+print(f"Lookup Result       : {location_cache[server_location]}")

@@ -1,7 +1,3 @@
-# HOOK DEMO: The bug that crashed a production deployment at 2 AM
-#
-# A config file gave the replica count as "3" - a STRING, not an
-# integer. One data type mistake, one production outage.
 
 replica_count_from_config = "3"   # comes in as a string (e.g. from JSON/YAML)
 
