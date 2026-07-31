@@ -1,14 +1,6 @@
-# Basic for loop structure:
-#
-#   for variable in sequence:
-#       # code to execute
-#
-# - for           → keyword that starts the loop
-# - variable      → temporary name; its value changes every iteration
-# - in            → connects the variable to the sequence
-# - sequence      → what you want to loop over (range, list, string, etc.)
-# - :             → colon is required — don't forget it
-# - indented block → code inside the loop (use tab or 4 spaces)
+# ============================================================
+# Topic: for loop — Syntax & Structure
+# ============================================================
 
 services = ["auth-service", "payment-service", "notification-service"]
 

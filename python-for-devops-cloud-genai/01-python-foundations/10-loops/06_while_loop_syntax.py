@@ -1,15 +1,7 @@
-# Syntax:
-#   while condition:
-#       # code to execute
-#
-# Step 1 — Python checks the condition.
-# Step 2 — If True  → runs the indented block.
-# Step 3 — Block finishes → goes back to Step 1 and checks again.
-# Step 4 — If False → loop ends, code below the loop runs.
-#
-# This cycle (check → run → check → run) continues as long as
-# the condition stays True.
-#
+# ============================================================
+# Topic: while loop — Syntax & How It Works Step by Step
+# ============================================================
+
 # If the condition NEVER becomes False → infinite loop.
 # The program never stops. This is a bug.
 
@@ -18,6 +10,7 @@ print("=== Basic while loop ===")
 count = 1
 while count <= 5:
     print(f"Count is: {count}")
+    print("other logic can go here...")
     count += 1          # REQUIRED: something must eventually make the condition False
 print("Loop done.\n")
 
@@ -44,3 +37,17 @@ i = 1
 while i <= 3:
     print(f"  Iteration {i}")
     i += 1
+
+
+# Real World Example: A traffic spike hits production. The Auto Scaling Group needs to spin up 3 new instances to reach the target capacity.
+
+print("=== Auto Scaling Group — Capacity Ramp-Up ===")
+
+instances_needed = 3
+instances_running = 0
+
+while instances_running < instances_needed:
+    instances_running += 1
+    print(f"Spinning up instance #{instances_running}...")
+
+print(f"Target capacity reached ({instances_needed} instances). Auto Scaling Group stable.\n")

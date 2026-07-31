@@ -1,3 +1,7 @@
+# ============================================================
+# Topic: while loop — The Counter Pattern (3 Steps)
+# ============================================================
+
 # The Counter Pattern — always follow these 3 steps with a while loop:
 #
 #   Step 1: Initialize the counter BEFORE the loop

@@ -1,3 +1,7 @@
+# ============================================================
+# Topic: Real-World While Loop Patterns — Production Systems
+# ============================================================
+
 # This file simulates real-world patterns found in production systems.
 # In actual production, these loops run continuously (24/7).
 # Here we use a limited iteration count to demonstrate the concept safely.
@@ -83,7 +87,3 @@ while build_is_running:
         print("    Build succeeded!")
         build_is_running = False
 print()
-
-print("=== Key Insight ===")
-print("A while loop is a THINKING PATTERN, not just syntax.")
-print("Use it when your system reacts to events — not when it counts items.")

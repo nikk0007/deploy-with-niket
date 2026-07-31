@@ -1,3 +1,7 @@
+# ============================================================
+# Topic: for-else — Python's Hidden Weapon
+# ============================================================
+
 # Rule:
 #   else runs when the loop completes NATURALLY (break never fired).
 #   If break fired — else is SKIPPED entirely. No exceptions.

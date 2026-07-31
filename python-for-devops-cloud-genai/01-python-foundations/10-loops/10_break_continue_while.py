@@ -1,5 +1,6 @@
-# break and continue work inside while loops exactly like in for loops.
-# However, there is one important gotcha with continue in a while loop.
+# ============================================================
+# Topic: break and continue — Inside a while loop
+# ============================================================
 
 # ---- break in while — CloudWatch Log Monitor ----
 print("=== break in while — CloudWatch Log Monitor ===")
@@ -29,20 +30,3 @@ while server < 10:
         print(f"server-{server} — flagged for manual review, skipping auto-check")
         continue
     print(f"server-{server} — automated health check: PASSED")
-
-
-# ---- The gotcha — counter update placement ----
-print("\n=== GOTCHA: Counter update MUST come before continue ===")
-print("""
-WRONG (causes infinite loop when server == 3):
-  while server < 10:
-      if server == 3:
-          continue          <- server never gets updated, stuck at 3 forever!
-      server += 1
-
-CORRECT:
-  while server < 10:
-      server += 1           <- update first
-      if server == 3:
-          continue          <- now safe to skip
-""")

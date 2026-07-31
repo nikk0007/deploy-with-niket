@@ -1,4 +1,4 @@
-# Section 3: The else Block
+# The else Block
 # Example: IPL match ticket availability
 
 match_tickets_available = False

@@ -1,6 +1,6 @@
-# break: the moment it is hit — exit the loop immediately.
-# continue keeps the loop alive and skips one round.
-# break ends the loop right there, right now.
+# ============================================================
+# Topic: break — The Emergency Stop
+# ============================================================
 
 # ---- Example 1: Cloud Cost Anomaly Detection ----
 print("=== Cloud Cost Anomaly Detector ===")
@@ -56,10 +56,3 @@ for instance_type, status in instances:
         break   # found what we need — no point checking further
     print(f"  Checking {instance_type}... not a match or not available.")
 
-print("""
-Mental Model:
-  break = an airport security scanner.
-  Bags are coming down the conveyor belt.
-  A prohibited item is detected — everything stops. Full stop. Investigation begins.
-  That is exactly what break does in code.
-""")

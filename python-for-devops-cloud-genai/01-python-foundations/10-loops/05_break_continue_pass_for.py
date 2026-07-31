@@ -1,3 +1,8 @@
+# ============================================================
+# 06_break_continue_pass_for.py
+# Topic: break, continue, pass — Quick Reference in a for loop
+# ============================================================
+
 # ---- pass — The Placeholder ----
 # Use pass when you want to write a skeleton first and fill in logic later.
 # It does nothing, but prevents a syntax error on an empty block.

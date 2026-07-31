@@ -1,5 +1,11 @@
-# Section 6: The elif Keyword
+# The elif Keyword
 # Example: Delivery app order status
+# Rules to remember:
+#   - You can write as many elif blocks as you need.
+#   - Python checks conditions top to bottom and stops
+#     at the FIRST True condition.
+#   - All remaining elif/else blocks are skipped after that.
+#   - Only ONE block runs, every time.
 
 order_status = input(
     "Enter order status (placed/out for delivery/delivered/cancelled): "
@@ -16,9 +22,4 @@ elif order_status == "cancelled":
 else:
     print("Unknown status. Please contact support.")
 
-# Rules to remember:
-#   - You can write as many elif blocks as you need.
-#   - Python checks conditions top to bottom and stops
-#     at the FIRST True condition.
-#   - All remaining elif/else blocks are skipped after that.
-#   - Only ONE block runs, every time.
+

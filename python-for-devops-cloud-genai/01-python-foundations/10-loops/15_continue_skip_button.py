@@ -1,6 +1,6 @@
-# continue has one job:
-# Skip the current iteration and move on to the next one.
-# The loop does NOT stop — only that one round is skipped.
+# ============================================================
+# Topic: continue — The Skip Button
+# ============================================================
 
 # ---- Example 1: Cloud Region Filter — skip INVALID entries ----
 print("=== Cloud Region Filter — Skip INVALID Entries ===")

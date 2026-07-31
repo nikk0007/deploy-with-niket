@@ -1,3 +1,7 @@
+# ============================================================
+# Topic: Looping Through a List — Multi-Region Deployment
+# ============================================================
+
 # You do not need range() to loop through a list.
 # Pass the list directly after 'in' and Python handles the rest.
 
@@ -27,8 +31,3 @@ microservices = [
 
 for service in microservices:
     print(f"Health check passed for {service}")
-
-# The code never changes — only the list does.
-# 4 servers  → 4 iterations
-# 40 servers → 40 iterations
-# Zero code changes. This is the real power of loops.

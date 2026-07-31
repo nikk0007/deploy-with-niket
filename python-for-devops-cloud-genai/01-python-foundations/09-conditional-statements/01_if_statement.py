@@ -1,4 +1,4 @@
-# Section 2: The if Statement
+# The if Statement
 # Example: Bank KYC / Aadhaar verification check
 
 aadhaar_verified = True

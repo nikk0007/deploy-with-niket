@@ -1,3 +1,7 @@
+# ============================================================
+# Topic: enumerate() and zip() — Level Up Your Loops
+# ============================================================
+
 # ---- enumerate() — get the index alongside each item ----
 print("=== enumerate() — GenAI Prompt Batch Logging ===")
 prompts = [
@@ -40,4 +44,3 @@ for iid, itype, status in zip(instance_ids, instance_types, statuses):
 print("\n=== enumerate + zip — Numbered Region Report ===")
 for idx, (region, latency) in enumerate(zip(regions, latency_ms), start=1):
     print(f"#{idx} | {region} | {latency}ms")
-

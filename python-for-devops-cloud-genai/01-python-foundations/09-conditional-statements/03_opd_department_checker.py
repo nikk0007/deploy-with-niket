@@ -1,4 +1,4 @@
-# Section 5: Mini Project 1 - OPD Department Checker
+# Mini Project 1 - OPD Department Checker
 #
 # Scenario: Today only two OPD departments are open at a government
 # hospital - Ortho and Cardiology.
@@ -12,11 +12,6 @@ if department == "ortho" or department == "cardiology":
 else:
     print("Sorry, this OPD is closed today. Please visit tomorrow.")
 
-# Concepts used here:
-#   == (double equal)  -> comparison, NOT assignment
-#   or operator         -> True if ANY one condition is True
-#   f-string             -> f"...{variable}..." inserts variable value
-#
 # Try it:
 #   Input "Cardiology" -> .lower() -> "cardiology" -> condition True
 #   Input "Dentistry"  -> .lower() -> "dentistry"  -> condition False

@@ -1,3 +1,8 @@
+# ============================================================
+# 18_break_and_continue_together.py
+# Topic: break + continue Together — GenAI Batch Processing
+# ============================================================
+
 # Real systems often need both in the same loop:
 # continue → skip corrupted or invalid entries, keep going
 # break    → stop everything if a critical limit is crossed

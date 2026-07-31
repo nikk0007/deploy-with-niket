@@ -1,0 +1,19 @@
+# MATCH-CASE
+# Mini Project: Mobile Recharge Plan Info System
+#
+# NOTE: match-case requires Python 3.10 or higher.
+# If your version is older, either update Python or use if/elif instead.
+
+plan = input("Enter plan type (daily/weekly/monthly/annual): ").lower()
+
+match plan:
+    case "daily":
+        print("Daily Plan - Rs. 19 | 1GB data | Valid 1 day")
+    case "weekly":
+        print("Weekly Plan - Rs. 99 | 7GB data | Valid 7 days")
+    case "monthly":
+        print("Monthly Plan - Rs. 299 | 2GB/day | Valid 28 days")
+    case "annual":
+        print("Annual Plan - Rs. 2999 | 2GB/day | Valid 365 days")
+    case _:
+        print("Invalid plan type. Please choose from the options above.")

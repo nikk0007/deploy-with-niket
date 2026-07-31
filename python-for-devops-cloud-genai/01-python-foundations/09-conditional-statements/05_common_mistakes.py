@@ -1,4 +1,4 @@
-# Section 8: Common Mistakes (Beginner Errors)
+# Common Mistakes (Beginner Errors)
 # Each mistake below is shown as a comment (WRONG) followed by
 # the corrected, runnable version (RIGHT).
 

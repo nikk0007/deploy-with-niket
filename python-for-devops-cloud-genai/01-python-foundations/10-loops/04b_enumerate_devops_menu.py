@@ -1,5 +1,4 @@
 # ============================================================
-# 21_enumerate_devops_menu.py
 # Topic: Practical use of enumerate() — DevOps Control Panel
 # ============================================================
 

@@ -1,3 +1,7 @@
+# ============================================================
+# Topic: for vs while — Decision Framework
+# ============================================================
+
 # DECISION FRAMEWORK — ask yourself these questions:
 #
 #   Q1: Do I know how many times to repeat?
@@ -60,10 +64,3 @@ while round_num <= 5:
 
 print("\nConclusion: Same output. But 'for' is cleaner when the count is known.")
 print("'while' forces you to manage the counter manually — more room for bugs.")
-
-# ---- Common mistake reminder ----
-print("\n=== Common Mistake: while True without break ===")
-print("NEVER do this:")
-print("  while True:")
-print("      do_something()   # runs forever — system hangs!")
-print("\nALWAYS pair 'while True' with a proper 'break' condition.")
