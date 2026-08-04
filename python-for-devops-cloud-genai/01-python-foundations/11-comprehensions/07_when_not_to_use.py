@@ -1,4 +1,4 @@
-# DEMO 8 — When NOT to Use Comprehensions
+# When NOT to Use Comprehensions
 # Scenario: filtering GenAI API call logs that exceeded both cost AND latency limits
 
 api_calls = [
@@ -21,15 +21,9 @@ def exceeds_latency(call):
 
 # ── BAD: cramming too much logic into one comprehension ──
 # This technically works, but it is hard to read at a glance.
-flagged_calls_bad = [
-    call
-    for call in api_calls
-    if exceeds_cost(call)
-    and exceeds_latency(call)
-]
+flagged_calls_bad = [call for call in api_calls if exceeds_cost(call) and exceeds_latency(call)]
 
 print(flagged_calls_bad)
-
 
 # ── GOOD: use a normal for loop when logic gets complex ──
 flagged_calls_good = []

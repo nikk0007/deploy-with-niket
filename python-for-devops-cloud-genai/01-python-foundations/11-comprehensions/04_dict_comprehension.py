@@ -1,4 +1,4 @@
-# DEMO 5 — Dictionary Comprehension
+# Dictionary Comprehension
 # Real-world scenario: building a service-name to port-number lookup map
 
 services = ["auth-service", "payment-service", "notification-service"]

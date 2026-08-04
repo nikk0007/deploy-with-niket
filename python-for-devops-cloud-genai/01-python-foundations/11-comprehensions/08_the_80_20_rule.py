@@ -1,4 +1,4 @@
-# DEMO 9 — The 80/20 Rule
+# The 80/20 Rule
 # The 3 comprehension patterns you'll use in 90% of real DevOps/Cloud/GenAI code
 
 # ── Pattern 1: TRANSFORM ──

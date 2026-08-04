@@ -1,4 +1,4 @@
-# DEMO 7 — Real DevOps Example
+# Real DevOps Example
 # Scenario: AWS returns a list of EC2 instance names. You only want the web servers.
 
 instances = [
