@@ -1,4 +1,4 @@
-# Section 9: COMMON MISTAKES with return values
+# COMMON MISTAKES with return values
 
 print("=== Mistake 1: writing code after return (dead code) ===")
 

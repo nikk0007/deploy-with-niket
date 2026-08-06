@@ -1,6 +1,5 @@
 # ============================================================
 # SECTION 5 — PURE vs IMPURE FUNCTIONS
-# Python for DevOps, Cloud & GenAI | Types of Functions
 # ============================================================
 
 print("=" * 55)
@@ -9,7 +8,7 @@ print("=" * 55)
 
 # ---- PURE FUNCTION ----
 
-def calculate_monthly_cost(instances: int, hours_per_day: int, cost_per_hour: float) -> float:
+def calculate_monthly_cost(instances, hours_per_day, cost_per_hour):
     """Pure function — same inputs ALWAYS give same output. No side effects."""
     return instances * hours_per_day * 30 * cost_per_hour
 
@@ -20,7 +19,7 @@ print(f"  Call 2: ${calculate_monthly_cost(10, 8, 0.096):.2f}  ← Same result, 
 print(f"  Call 3: ${calculate_monthly_cost(10, 8, 0.096):.2f}  ← Predictable. Testable.")
 
 # Pure: another example
-def is_pod_healthy(pod: dict) -> bool:
+def is_pod_healthy(pod):
     """Pure — just reads input, returns a bool, touches nothing else."""
     return pod.get("status") == "Running" and pod.get("restart_count", 0) < 5
 
@@ -61,7 +60,7 @@ print("  ⚠️  This global state can get corrupted in multi-threaded code!")
 
 print("\n" + "-" * 55)
 
-def call_llm_api_pure(prompt: str, current_count: int) -> tuple:
+def call_llm_api_pure(prompt, current_count):
     """
     Pure version — takes count in, returns updated count out.
     No global state modified.
@@ -83,7 +82,6 @@ print("  ✅ No global state touched. Predictable. Thread-safe.")
 
 print("\n" + "=" * 55)
 print("  RULES TO REMEMBER:")
-print("  ✅ Default: Pure functions likhne ki koshish karo")
-print("  ⚠️  Impure: Sirf I/O ke liye — DB, API, Files")
-print("  ❌ Impure functions ACCIDENTALLY mat likho")
+print("  ✅ Default: Try to write PURE functions — same input → same output, no side effects.")
+print("  ❌ Don't write impure functions Accidentally — they are hard to test and debug.")
 print("=" * 55)

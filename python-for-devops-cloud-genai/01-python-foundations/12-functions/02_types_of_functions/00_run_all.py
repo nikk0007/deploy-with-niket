@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
 # ============================================================
 # MASTER RUNNER — Types of Functions in Python
-# Python for DevOps, Cloud & GenAI Series
-#
-# Run individual files:  python 01_builtin_functions.py
-# Run all in sequence:   python 00_run_all.py
 # ============================================================
 
 import subprocess
@@ -46,8 +42,6 @@ if __name__ == "__main__":
     for i, (f, t) in enumerate(DEMOS, 1):
         print(f"  {i:2}. {f}")
 
-    print("\n  Run a specific section: python 03_args_kwargs.py")
-    print("  Run all sections:       python 00_run_all.py")
     input("\n  [ Press ENTER to start running all demos... ]")
 
     for filename, title in DEMOS:

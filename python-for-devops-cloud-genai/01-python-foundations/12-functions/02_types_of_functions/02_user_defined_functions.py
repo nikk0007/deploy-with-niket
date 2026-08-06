@@ -1,6 +1,5 @@
 # ============================================================
 # SECTION 2 — USER-DEFINED FUNCTIONS
-# Python for DevOps, Cloud & GenAI | Types of Functions
 # ============================================================
 
 print("=" * 55)
@@ -52,4 +51,4 @@ summary = get_instance_summary("i-0abc123", cpu=45, memory_gb=7.2)
 for key, value in summary.items():
     print(f"  {key}: {value}")
 
-print("\n✅ Functions ke 3 parts: Parameters | Body | Return Value")
+print("\n✅ Functions has 3 parts: Parameters | Body | Return Value")

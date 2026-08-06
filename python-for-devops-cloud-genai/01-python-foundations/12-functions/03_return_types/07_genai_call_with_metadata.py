@@ -1,4 +1,4 @@
-# Section 8: Generative AI Use Case - returning the AI answer
+# Generative AI Use Case - returning the AI answer
 # PLUS production-relevant metadata (tokens, latency, stop reason).
 #
 # Two versions again: the REAL one calling the Anthropic API (needs
@@ -43,7 +43,7 @@ def call_ai_with_metadata(prompt, system_prompt="You are a helpful assistant."):
     start_time = time.time()
 
     # Pretend processing time
-    time.sleep(0.05)
+    time.sleep(0.5)
 
     answer = (
         "1. CrashLoopBackOff or repeated pod restarts.\n"

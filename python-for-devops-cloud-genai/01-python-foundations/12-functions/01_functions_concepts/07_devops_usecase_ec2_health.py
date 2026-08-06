@@ -1,11 +1,7 @@
 # ============================================================
-# 07_devops_usecase_ec2_health.py
 # Topic: Real DevOps Use Case — EC2 Health Checker
 # ============================================================
 
-# In production you may have dozens or hundreds of EC2 instances.
-# Writing health check logic inline every time is unmaintainable.
-# One function — call it anywhere: monitoring scripts, Lambda, CI/CD pipelines.
 #
 # NOTE: This file simulates AWS API responses so it runs without credentials.
 #       In production, replace the simulated data with real boto3 calls (shown in comments).

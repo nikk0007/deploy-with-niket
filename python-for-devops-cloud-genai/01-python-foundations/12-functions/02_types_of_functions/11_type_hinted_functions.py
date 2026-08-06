@@ -1,6 +1,5 @@
 # ============================================================
 # SECTION 11 — TYPE-HINTED FUNCTIONS
-# Python for DevOps, Cloud & GenAI | Types of Functions
 # ============================================================
 
 from typing import List, Dict, Optional, Tuple, Union
@@ -32,12 +31,7 @@ def deploy_container(
     environment: str,
     labels:      Optional[Dict[str, str]] = None
 ) -> Dict[str, str]:
-    """
-    With type hints:
-    - IDE knows 'labels' is Optional[Dict[str, str]]
-    - mypy can catch type errors before runtime
-    - Auto-documentation in FastAPI
-    """
+
     if labels is None:
         labels = {}
     return {
@@ -151,10 +145,3 @@ print(f"  t3.micro  × 720h          = ${get_instance_cost('t3.micro',  720)}")
 print(f"  c5.large  × 720h          = ${get_instance_cost('c5.large',  720)}")
 print(f"  m5.xlarge × 720h (20% off)= ${get_instance_cost('m5.xlarge', 720, 0.20)}")
 
-
-print("\n✅ WHY TYPE HINTS?")
-print("   1️⃣  IDE auto-complete & error highlighting in VS Code / PyCharm")
-print("   2️⃣  mypy / pyright se production se pehle bugs pakdo")
-print("   3️⃣  FastAPI mein type hints se automatic API docs banti hai")
-print("   4️⃣  Code zyada readable hota hai — parameters ka purpose clear")
-print("\n✅ RULE: Naya code ALWAYS type hints ke saath likho!")

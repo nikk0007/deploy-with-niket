@@ -1,4 +1,4 @@
-# Section 7 - Use Case 2: Kubernetes Namespace Health Summary
+# Use Case 2: Kubernetes Namespace Health Summary
 #
 # Same approach as the S3 file: a real version using the kubernetes
 # client (needs a real cluster/kubeconfig), and a simulated version

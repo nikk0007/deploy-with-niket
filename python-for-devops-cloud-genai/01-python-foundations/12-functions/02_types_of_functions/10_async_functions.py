@@ -1,6 +1,5 @@
 # ============================================================
 # SECTION 10 — ASYNC FUNCTIONS
-# Python for DevOps, Cloud & GenAI | Types of Functions
 # ============================================================
 
 import asyncio

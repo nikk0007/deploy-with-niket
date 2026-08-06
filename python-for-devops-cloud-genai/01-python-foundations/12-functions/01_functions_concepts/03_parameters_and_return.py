@@ -1,5 +1,4 @@
 # ============================================================
-# 03_parameters_and_return.py
 # Topic: Parameters, Arguments, and Return Values
 # ============================================================
 
@@ -26,7 +25,6 @@ print()
 # ============================================================
 
 # Without return — function acts but gives nothing back.
-# Like a job that does the work but throws the result in the bin.
 
 def log_deployment_no_return(service, environment):
     message = f"[DEPLOY] {service} deployed to {environment}"

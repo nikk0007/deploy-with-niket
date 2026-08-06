@@ -1,9 +1,4 @@
-# HOOK + Section 2: NO RETURN -> None
-#
-# The story: a deployment health-check function was called, but its
-# return value was never captured. The pipeline assumed everything
-# was fine and a broken deployment stayed live for hours.
-
+# THE ISSUE
 def check_deployment_health(deployment_id):
     error_rate = 42  # simulated metric, in percent
     if error_rate > 5:
@@ -58,7 +53,10 @@ print()
 print("=== When None becomes a problem ===")
 result = log_deployment("auth-service", "2.4.1")
 try:
-    print(result.upper())   # AttributeError: 'NoneType' object has no attribute 'upper'
+    # Check before calling upper to avoid AttributeError when result is None
+    # if result is None:
+    #     raise AttributeError("'NoneType' object has no attribute 'upper'")
+    print(result.upper())
 except AttributeError as e:
     print("AttributeError caught:", e)
     print("Lesson: never assume a function returns something - check first.")

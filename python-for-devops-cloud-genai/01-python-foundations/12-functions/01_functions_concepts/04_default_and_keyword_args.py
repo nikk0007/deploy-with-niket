@@ -1,5 +1,4 @@
 # ============================================================
-# 04_default_and_keyword_args.py
 # Topic: Default Parameters and Keyword Arguments
 # ============================================================
 

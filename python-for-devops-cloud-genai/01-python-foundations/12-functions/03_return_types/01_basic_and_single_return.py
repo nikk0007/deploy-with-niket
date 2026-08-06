@@ -1,4 +1,4 @@
-# Section 1: WHY FUNCTIONS RETURN VALUES
+# WHY FUNCTIONS RETURN VALUES
 # Example: an autoscaler needs to know if a cloud instance type is
 # available before it can decide whether to scale up or wait.
 

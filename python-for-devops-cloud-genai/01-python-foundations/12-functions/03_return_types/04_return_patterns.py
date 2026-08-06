@@ -1,4 +1,4 @@
-# Section 6: MULTIPLE RETURN PATTERNS
+# MULTIPLE RETURN PATTERNS
 
 print("=== Pattern 1: status + data together ===")
 # Don't just return data - return status alongside it, so the
@@ -22,6 +22,7 @@ def fetch_ec2_instance_details(instance_id):
 
 details, status = fetch_ec2_instance_details("i-0abc123def456")
 if status == "success":
+    # details showing error as we have not checked if details is None before accessing its keys
     print(f"Instance type: {details['instance_type']} | State: {details['state']}")
 else:
     print(f"Fetch failed: {status}")
@@ -34,8 +35,8 @@ else:
 
 
 print()
-print("=== Pattern 2: related computed values that belong together ===")
-
+print("=== Pattern 2: Multiple statistics from the same data ===")
+# A function computes multiple values from the same input, and all those values are useful together.
 
 def analyze_pipeline_run_times(durations_seconds):
     average = sum(durations_seconds) / len(durations_seconds)
@@ -45,7 +46,7 @@ def analyze_pipeline_run_times(durations_seconds):
     failure_count = len([d for d in durations_seconds if d <= 0])
     return average, longest, shortest, success_count, failure_count
 
-
+# These values naturally belong together because they are all statistics about the same pipeline execution data.
 avg, longest, shortest, passed, failed = analyze_pipeline_run_times(
     [120, 95, -1, 140, 88, 110, -1, 132, 99, 105]
 )
@@ -59,12 +60,22 @@ print("2-4 fixed, predictable values  -> multiple return (tuple unpacking)")
 print("5+ values, or structure may change -> return a dictionary")
 
 # Example of the dictionary style for a larger structure:
-example_response = {
-    "status": "ok",
-    "data": {"region": "ap-south-1"},
-    "metadata": {"source": "audit-script"},
-    "request_id": "req-12345",
-    "timestamp": "2026-06-21T10:00:00Z",
-    "processing_time_ms": 142
-}
-print(example_response)
+def get_server_info(server_name):
+    return {
+        "name": server_name,
+        "ip": "10.0.1.25",
+        "status": "Running",
+        "cpu": 42,
+        "memory": 68,
+        "disk": 71,
+        "region": "ap-south-1"
+    }
+
+
+server = get_server_info("web-server")
+
+print(f"Name: {server['name']}")
+print(f"Status: {server['status']}")
+print(f"CPU: {server['cpu']}%")
+print(f"Memory: {server['memory']}%")
+print(f"Disk: {server['disk']}%")

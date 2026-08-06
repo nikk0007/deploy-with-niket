@@ -1,6 +1,5 @@
 # ============================================================
 # SECTION 3 — *ARGS AND **KWARGS
-# Python for DevOps, Cloud & GenAI | Types of Functions
 # ============================================================
 
 print("=" * 55)
@@ -68,4 +67,3 @@ full_deploy(
 )
 
 print("\n✅ ORDER RULE: regular args → *args → **kwargs")
-print("   Ulta kiya toh Python error dega!")

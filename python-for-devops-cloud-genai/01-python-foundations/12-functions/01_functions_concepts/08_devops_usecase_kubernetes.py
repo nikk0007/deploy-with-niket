@@ -1,5 +1,4 @@
 # ============================================================
-# 08_devops_usecase_kubernetes.py
 # Topic: Real DevOps Use Case — Kubernetes Pod Self-Healing
 # ============================================================
 

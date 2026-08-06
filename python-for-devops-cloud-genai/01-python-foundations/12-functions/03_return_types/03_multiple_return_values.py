@@ -1,4 +1,6 @@
-# Section 5: MULTIPLE RETURN VALUES - Python's secret
+# MULTIPLE RETURN VALUES
+
+
 # Example: a server metrics check that needs to report several
 # numbers and a status, all in one go.
 

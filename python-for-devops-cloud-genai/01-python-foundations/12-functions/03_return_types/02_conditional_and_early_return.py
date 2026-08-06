@@ -1,6 +1,7 @@
-# Section 4: CONDITIONAL RETURN - one function, different answers
-# Example: classify an HTTP status code from an API health check.
+# CONDITIONAL RETURN - one function, different answers
 
+
+# Example: classify an HTTP status code from an API health check.
 def classify_http_status(status_code):
     if status_code == 200:
         return "OK - Request successful"

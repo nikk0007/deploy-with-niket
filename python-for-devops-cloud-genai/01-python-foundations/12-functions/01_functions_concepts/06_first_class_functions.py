@@ -1,5 +1,4 @@
 # ============================================================
-# 06_first_class_functions.py
 # Topic: Functions as First-Class Objects
 # ============================================================
 
@@ -20,7 +19,7 @@ def validate_aws_instance_id(instance_id):
     suffix = instance_id[2:]
     return len(suffix) in (8, 17) and all(c in "0123456789abcdef" for c in suffix)
 
-# Store the function in a variable — no parentheses (that would call it)
+# Store the function in a variable — no parentheses (as that would call it)
 checker = validate_aws_instance_id
 
 print("=== Storing a function in a variable ===")
@@ -60,58 +59,3 @@ run_pre_deployment_check("my_prod_bucket",      validate_s3_bucket_name)
 run_pre_deployment_check("my-prod-bucket",      validate_s3_bucket_name)
 
 print()
-
-# ---- 3. A list of functions — running a full validation pipeline ----
-# This pattern powers middleware chains, CI/CD gate pipelines, and plugin systems.
-
-def check_replicas(config):
-    return config.get("replicas", 0) >= 2
-
-def check_health_probe(config):
-    return "health_probe_path" in config
-
-def check_resource_limits(config):
-    return "cpu_limit" in config and "memory_limit" in config
-
-def check_image_tag(config):
-    return config.get("image_tag", "latest") != "latest"
-
-print("=== Running a validation pipeline ===\n")
-
-deployment_config = {
-    "service": "payment-service",
-    "replicas": 3,
-    "health_probe_path": "/healthz",
-    "cpu_limit": "500m",
-    "memory_limit": "512Mi",
-    "image_tag": "v2.1.4",
-}
-
-validation_pipeline = [
-    ("Replica count >= 2",     check_replicas),
-    ("Health probe defined",   check_health_probe),
-    ("Resource limits set",    check_resource_limits),
-    ("No 'latest' image tag",  check_image_tag),
-]
-
-all_passed = True
-for check_name, check_fn in validation_pipeline:
-    passed = check_fn(deployment_config)
-    status = "PASS" if passed else "FAIL"
-    print(f"  [{status}] {check_name}")
-    if not passed:
-        all_passed = False
-
-print()
-if all_passed:
-    print("All checks passed. Deployment approved.")
-else:
-    print("One or more checks failed. Deployment blocked.")
-
-print("""
-This pattern is everywhere in production:
-  - Web frameworks    → middleware chains
-  - Data pipelines    → transformation steps
-  - CI/CD systems     → gate checks before promotion
-  - Testing frameworks → fixture and hook injection
-""")

@@ -1,4 +1,4 @@
-# Section 7 - Use Case 1: AWS S3 Bucket Compliance Audit
+# Use Case 1: AWS S3 Bucket Compliance Audit
 #
 # This file has two parts:
 #   1) The REAL production version using boto3 (requires AWS credentials

@@ -17,8 +17,7 @@ print(status_list)
 
 
 # ── Comprehension with conditional expression ──
-status_list = ["Healthy" if rt <= HEALTHY_THRESHOLD else "Degraded"
-               for rt in response_times_ms]
+status_list = ["Healthy" if rt <= HEALTHY_THRESHOLD else "Degraded" for rt in response_times_ms]
 
 print(status_list)
 # Same output: ['Healthy', 'Degraded', 'Healthy', 'Degraded', 'Healthy']
