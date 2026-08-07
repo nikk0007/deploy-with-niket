@@ -15,10 +15,9 @@ DEMOS = [
     ("05_pure_vs_impure.py",        "SECTION 5  — Pure vs Impure Functions"),
     ("06_recursive_functions.py",   "SECTION 6  — Recursive Functions"),
     ("07_nested_closures.py",       "SECTION 7  — Nested Functions & Closures"),
-    ("08_decorator_functions.py",   "SECTION 8  — Decorator Functions"),
-    ("09_generator_functions.py",   "SECTION 9  — Generator Functions"),
-    ("10_async_functions.py",       "SECTION 10 — Async Functions"),
-    ("11_type_hinted_functions.py", "SECTION 11 — Type-Hinted Functions"),
+    ("08_generator_functions.py",   "SECTION 8  — Generator Functions"),
+    ("09_async_functions.py",       "SECTION 9  — Async Functions"),
+    ("10_type_hinted_functions.py", "SECTION 10 — Type-Hinted Functions"),
 ]
 
 def run_demo(filename, title):

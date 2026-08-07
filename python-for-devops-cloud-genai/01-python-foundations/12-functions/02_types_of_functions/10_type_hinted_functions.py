@@ -1,5 +1,5 @@
 # ============================================================
-# SECTION 11 — TYPE-HINTED FUNCTIONS
+# SECTION 10 — TYPE-HINTED FUNCTIONS
 # ============================================================
 
 from typing import List, Dict, Optional, Tuple, Union
