@@ -1,6 +1,5 @@
 """
-DEMO 06: Complete Real-World Pipeline — JSON, YAML, CSV with File Handling
-Topic: File Handling in Python
+Complete Real-World Pipeline — JSON, YAML, CSV with File Handling
 Use Case: DevOps/GenAI — End-to-end pipeline that reads a Kubernetes YAML
           manifest, checks it against a policy JSON, generates a CSV report,
           and appends to an audit log.
@@ -368,4 +367,4 @@ for f in sorted(WORKSPACE.rglob("*")):
 import shutil
 shutil.rmtree(WORKSPACE)
 print(f"\n[Cleanup] Removed demo workspace.")
-print("[Done] Demo 06 complete.")
+print("[Done] Demo complete.")

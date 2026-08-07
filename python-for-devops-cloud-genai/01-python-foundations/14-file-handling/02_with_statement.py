@@ -1,7 +1,5 @@
 """
-DEMO 02: open/close vs try/finally vs with Statement
-Topic: File Handling in Python
-Use Case: DevOps — Terraform backend config processing
+open/close vs try/finally vs with Statement
 
 Demonstrates:
   - The risky pattern: open() without close()
@@ -99,7 +97,7 @@ def parse_backend_config_try_finally(path):
         print(f"  [PermissionError] Cannot read: {path} — check file permissions")
         return {}
     finally:
-        if file:
+        if file: # it means file was successfully opened
             file.close()
             print("  [finally] file.close() called — file handle released.")
 

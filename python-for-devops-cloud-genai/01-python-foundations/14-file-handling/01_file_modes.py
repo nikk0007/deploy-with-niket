@@ -1,20 +1,18 @@
 """
-DEMO 01: File Modes
-Topic: File Handling in Python
-Use Case: DevOps/Cloud — Understanding what each file mode does
+File Modes
 
 Run this to see:
   - "r"  → read only (file must exist)
   - "w"  → write (OVERWRITES existing content — dangerous for logs!)
   - "a"  → append (adds to end, never overwrites)
-  - "x"  → exclusive create (fails if file exists — safe for lock files)
   - Mode errors and how to handle them
 """
 
 import os
 import tempfile
+import sys
 
-# Use a temp directory so demo files are auto-cleaned up
+# Create a temporary directory to avoid cluttering the current folder
 DEMO_DIR = tempfile.mkdtemp(prefix="python_filehandling_demo_")
 print(f"Demo files will be created in: {DEMO_DIR}\n")
 
@@ -22,6 +20,7 @@ print(f"Demo files will be created in: {DEMO_DIR}\n")
 def demo_path(filename):
     return os.path.join(DEMO_DIR, filename)
 
+# sys.exit(0)  # Exit early to avoid running the rest of the code in this snippet
 
 # ─────────────────────────────────────────────────────────────────────────────
 # MODE "w" — Write (creates OR overwrites)
@@ -98,38 +97,6 @@ except FileNotFoundError as e:
 
 
 # ─────────────────────────────────────────────────────────────────────────────
-# MODE "x" — Exclusive create (fails if file already exists)
-# ─────────────────────────────────────────────────────────────────────────────
-
-print("=" * 60)
-print('MODE "x" — Exclusive create (safe for distributed lock files)')
-print("=" * 60)
-
-lock_file = demo_path("pipeline.lock")
-
-# First process acquires the lock
-try:
-    with open(lock_file, "x") as f:
-        f.write("PID=12345 | pipeline=prod-deploy | acquired=2024-01-15T03:00:00Z\n")
-    print("[Process 1] Lock acquired. Created pipeline.lock")
-except FileExistsError:
-    print("[Process 1] Lock already held by another process. Skipping run.")
-
-# Second process (or second run) tries to acquire the same lock
-try:
-    with open(lock_file, "x") as f:
-        f.write("PID=99999 | pipeline=prod-deploy | acquired=2024-01-15T03:00:01Z\n")
-    print("[Process 2] Lock acquired.")
-except FileExistsError:
-    print("[Process 2] FileExistsError: Lock already held. Will not proceed.")
-    print("    ✅ This is correct behaviour — prevents concurrent deployments.")
-
-# Cleanup lock file
-os.remove(lock_file)
-print("[Cleanup] Lock file removed.")
-
-
-# ─────────────────────────────────────────────────────────────────────────────
 # Summary comparison
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -139,11 +106,13 @@ print("=" * 60)
 print('"r"  → Reading Kubernetes manifests, Terraform configs, kubeconfig')
 print('"w"  → Writing fresh reports: scan results, cost summaries, generated configs')
 print('"a"  → Writing logs, audit trails, deployment histories — NEVER use "w" here')
-print('"x"  → Creating lock files, ensuring single-writer in distributed pipelines')
 print('"rb" → Reading binary: Docker image layers, compressed artifacts, PDFs')
+
+# sys.exit(0)  # Exit early to avoid running the rest of the code in this snippet
 
 # Cleanup
 import shutil
-shutil.rmtree(DEMO_DIR)
+# shutil module is mainly used for file operations like copying and removing files/directories
+shutil.rmtree(DEMO_DIR) # Remove the temporary demo directory and its contents
 print(f"\n[Cleanup] Removed demo directory: {DEMO_DIR}")
 print("[Done] Demo 01 complete.")
