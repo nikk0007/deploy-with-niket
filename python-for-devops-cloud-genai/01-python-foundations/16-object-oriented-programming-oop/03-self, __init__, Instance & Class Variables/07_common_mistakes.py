@@ -1,8 +1,5 @@
-# demo_06_common_mistakes.py
 # ============================================================
 # VIDEO DEMO — Common Beginner Mistakes
-# Show these AFTER the main concepts — run each broken
-# example ONE AT A TIME and show the actual error message
 # ============================================================
 
 # -------------------------------------------------------

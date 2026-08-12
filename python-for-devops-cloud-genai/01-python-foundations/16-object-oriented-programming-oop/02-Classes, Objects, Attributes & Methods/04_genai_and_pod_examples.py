@@ -1,10 +1,3 @@
-# demo_04_genai_and_pod_examples.py
-# ============================================================
-# VIDEO DEMO — Part 5 & 6
-# Show: OpenAI Client pattern (GenAI) + Kubernetes Pod
-# Reinforces: Attributes + Methods pattern appears everywhere
-# ============================================================
-
 # ===========================================================
 # EXAMPLE 1: OpenAI Client (GenAI)
 # ===========================================================
@@ -90,10 +83,3 @@ print()
 worker_pod.describe()
 worker_pod.delete()
 
-# -------------------------------------------------------
-# TEACH:
-# Two completely different domains — GenAI and Kubernetes —
-# but the EXACT SAME pattern:
-#   Attributes (data) + Methods (actions) = Object
-# This is the shape of OOP everywhere.
-# -------------------------------------------------------

@@ -1,9 +1,3 @@
-# demo_03_instance_vs_class_variables.py
-# ============================================================
-# VIDEO DEMO — Part 5 & 6
-# Show: instance variables are unique per object,
-# class variables are shared by all objects
-# ============================================================
 
 class KubernetesCluster:
 
@@ -60,7 +54,6 @@ print("dev.node_count :", dev.node_count, "(unaffected)")
 
 # -------------------------------------------------------
 # STEP 4: CAUTION — mutable class variables affect everyone
-# This is one of the "common mistakes" to highlight
 # -------------------------------------------------------
 
 print("\n--- Mistake: mutating a class variable ---")
@@ -69,12 +62,3 @@ KubernetesCluster.supported_versions.append("1.34")
 print("prod.supported_versions:", prod.supported_versions)
 print("dev.supported_versions :", dev.supported_versions)
 print("test.supported_versions:", test.supported_versions)
-
-# -------------------------------------------------------
-# TEACH:
-# Adding "1.34" through the CLASS changed it for
-# EVERY object — because there is only ONE shared list.
-# This is exactly why class variables should hold
-# constants/configuration, not mutable shared state
-# that you expect to change per-object.
-# -------------------------------------------------------

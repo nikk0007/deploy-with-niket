@@ -1,18 +1,7 @@
-# demo_03_real_libraries_oop.py
 # ============================================================
-# VIDEO DEMO — Part 6
-# Show students: "You are ALREADY using OOP every day"
+# "You are ALREADY using OOP every day"
 # These are REAL library usage patterns (not runnable without keys)
-# Show these as READ-ONLY code — explain each line
 # ============================================================
-
-# -------------------------------------------------------
-# NOTE FOR TEACHER:
-# Do NOT run this file — it requires real AWS keys,
-# Kubernetes config, OpenAI keys, etc.
-# Just open it and SHOW the code while explaining.
-# The point is: spot the OOP pattern in each library.
-# -------------------------------------------------------
 
 
 # ===========================================================
@@ -36,11 +25,7 @@
 # ec2.stop_instances(InstanceIds=["i-1234567890abcdef0"])
 # ec2.terminate_instances(InstanceIds=["i-1234567890abcdef0"])
 
-# TEACH:
-# ec2 is an OBJECT
-# run_instances, describe_instances, stop_instances are METHODS
-# They are all grouped under the ec2 object — exactly like our EC2Manager class
-# boto3 just calls it client() instead of class
+
 
 
 # ===========================================================
@@ -66,11 +51,6 @@
 #     namespace="default"
 # )
 
-# TEACH:
-# v1 is an object of type CoreV1Api
-# list_namespaced_pod, delete_namespaced_pod are its methods
-# ALL pod operations live under the v1 object — just like our KubernetesManager
-
 
 # ===========================================================
 # OPENAI SDK
@@ -91,12 +71,6 @@
 #     model="text-embedding-3-small",
 #     input="DevOps automation"
 # )
-
-# TEACH:
-# client is an OpenAI object
-# responses.create and embeddings.create are methods
-# Notice: client.responses.create and client.embeddings.create
-# Two different "sub-objects" (responses, embeddings) — nested OOP
 
 
 # ===========================================================
@@ -135,18 +109,12 @@
 # )
 # print(response.content)
 
-# TEACH:
-# llm is a ChatOpenAI object
-# invoke() is its method
 # Want to switch to Claude? Just swap the class — same method name:
 #
 # from langchain_anthropic import ChatAnthropic
 # llm = ChatAnthropic(model="claude-sonnet-4-6")  # different class
 # response = llm.invoke("Same question")           # SAME method!
 #
-# This is the POWER of OOP — multiple classes, same interface
-# (This concept is called polymorphism — but we will cover that later)
-
 
 # ===========================================================
 # LANGGRAPH — Agent framework
@@ -171,10 +139,7 @@
 #   something = LibraryClass()     # Create an object
 #   something.do_action()          # Call a method on it
 #
-# That is OOP.
-# You have been reading it, using it, and building on it.
-# Now you know what it is called — and next video,
-# you will build it yourself from scratch.
+
 
 
 # ===========================================================

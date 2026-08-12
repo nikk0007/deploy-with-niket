@@ -1,9 +1,3 @@
-# demo_03_methods.py
-# ============================================================
-# VIDEO DEMO — Part 4
-# Show: "Methods are actions an object can perform"
-# Continue building on the same KubernetesCluster class
-# ============================================================
 
 class KubernetesCluster:
 
@@ -58,11 +52,3 @@ prod.upgrade()
 print("\n--- Operating on Development ---")
 dev.scale()
 dev.delete()
-
-# -------------------------------------------------------
-# TEACH:
-# prod.scale() reads like "production, scale yourself"
-# Each object calls methods independently
-# Methods often use the object's own attributes (self.name)
-# even though we are not explaining "self" in depth yet
-# -------------------------------------------------------

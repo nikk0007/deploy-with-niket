@@ -1,10 +1,3 @@
-# demo_04_three_types_of_methods.py
-# ============================================================
-# VIDEO DEMO — Part 7
-# Show: Instance Method vs Static Method vs Class Method
-# Using a realistic EC2Manager example
-# ============================================================
-
 import os
 
 
@@ -16,7 +9,7 @@ class EC2Manager:
         self.region = region
 
     # ---------------------------------------------------
-    # INSTANCE METHOD — needs self, operates on THIS object
+    # INSTANCE METHOD — needs self
     # ---------------------------------------------------
     def create(self):
         print(f"Creating EC2 instance in region: {self.region}")
@@ -36,7 +29,7 @@ class EC2Manager:
     # Used here as an alternate constructor
     # ---------------------------------------------------
     @classmethod
-    def from_env(cls):
+    def from_env(cls): # CLS IS THE CLASS ITSELF, NOT AN OBJECT
         region = os.environ.get("AWS_REGION", "ap-south-1")
         print(f"Reading region from environment: {region}")
         return cls(region)
@@ -76,19 +69,15 @@ ec2_from_env.create()
 
 
 # -------------------------------------------------------
-# SUMMARY TABLE — print this for the slide
+# SUMMARY TABLE
 # -------------------------------------------------------
 
 print("\n--- Summary ---")
-print(f"{'Method Type':<12} | Receives")
+print(f"{'Method Type':<12} | Receives") # :<12 means left-align in a 12-character wide column
 print("-" * 26)
 print(f"{'Instance':<12} | self")
 print(f"{'Static':<12} | Nothing")
 print(f"{'Class':<12} | cls")
 
 # -------------------------------------------------------
-# TEACH:
-# ec2.create()                       -> instance method (self)
-# EC2Manager.validate_region(...)    -> static method (nothing)
-# EC2Manager.from_env()              -> class method (cls)
-# -------------------------------------------------------
+

@@ -1,10 +1,3 @@
-# demo_01_procedural_chaos.py
-# ============================================================
-# VIDEO DEMO — Part 1 & 2
-# Show this first: "Functions work great for small scripts"
-# Then show how it becomes chaotic as project grows
-# ============================================================
-
 # -------------------------------------------------------
 # STEP 1: Small script — functions are perfect here
 # -------------------------------------------------------
@@ -82,13 +75,6 @@ def embed_claude():
 
 
 # -------------------------------------------------------
-# PAUSE HERE while teaching and ask the students:
-# "Which functions actually belong together?"
-# "How do you find all Kubernetes functions in this file?"
-# "What happens when we have 100 functions like this?"
-# -------------------------------------------------------
-
-# -------------------------------------------------------
 # STEP 5: Now call them — notice how messy this looks
 # -------------------------------------------------------
 
@@ -111,12 +97,3 @@ print("\n--- Running AI Operations ---")
 generate_openai()
 generate_claude()
 embed_openai()
-
-# -------------------------------------------------------
-# POINT TO MAKE:
-# 30 functions, 4 categories, one flat file.
-# No structure. No grouping. No clarity.
-# Imagine 6 months from now — 100 functions.
-# Imagine a new team member opening this file.
-# This is the PROBLEM that OOP solves.
-# -------------------------------------------------------

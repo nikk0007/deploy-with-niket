@@ -1,8 +1,5 @@
-# demo_04_when_not_to_use_oop.py
 # ============================================================
-# VIDEO DEMO — Part 7
-# Show: "When OOP is the WRONG choice"
-# Most instructors skip this — it builds real engineering judgment
+# "When OOP is the WRONG choice"
 # ============================================================
 
 
@@ -14,7 +11,6 @@
 import os
 import shutil
 from datetime import datetime
-
 
 def compress_old_logs(log_folder):
     """Archives logs older than 7 days."""
@@ -83,17 +79,7 @@ rename_files_by_date("/home/user/downloads")
 
 
 # -------------------------------------------------------
-# TEACH:
-# The class version is MORE code.
-# It is HARDER to read.
-# It adds ZERO value for a one-time utility script.
-# This is called over-engineering.
-# Good engineers avoid it.
-# -------------------------------------------------------
-
-
-# -------------------------------------------------------
-# THE DECISION RULE — show this as a diagram on slides
+# THE DECISION RULE — 
 # -------------------------------------------------------
 
 def show_decision_rule():
@@ -115,11 +101,6 @@ def show_decision_rule():
     │       Example: boto3, LangChain, your team's internal SDK       │
     │                                                                  │
     └──────────────────────────────────────────────────────────────────┘
-
-    RULE: Match the tool to the SIZE of the problem.
-          Not every problem needs a class.
-          Not every project needs functions only.
-          Good engineering judgment = knowing which is which.
     """
     print(rule)
 

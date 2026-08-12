@@ -1,0 +1,30 @@
+
+**Boto3:**
+
+```python
+ec2 = boto3.client("ec2")     # constructor
+ec2.run_instances()           # instance method
+ec2.stop_instances()          # instance method
+ec2.describe_instances()      # instance method
+```
+
+**LangChain:**
+
+```python
+llm = ChatOpenAI()    # constructor
+llm.invoke()           # instance method
+```
+
+**Kubernetes Client:**
+
+```python
+client = CoreV1Api()                  # constructor
+client.list_namespaced_pod()          # instance method
+```
+
+**OpenAI SDK:**
+
+```python
+client = OpenAI()                # constructor
+client.responses.create()        # instance method
+```

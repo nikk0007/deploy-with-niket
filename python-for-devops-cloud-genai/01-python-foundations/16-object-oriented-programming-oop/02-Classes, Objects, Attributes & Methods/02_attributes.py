@@ -1,10 +1,3 @@
-# demo_02_attributes.py
-# ============================================================
-# VIDEO DEMO — Part 3
-# Show: "Attributes are data that belong to a specific object"
-# DO NOT explain __init__ or self in depth here — just say
-# "ignore these for now, focus on the attribute names"
-# ============================================================
 
 class KubernetesCluster:
 
@@ -49,11 +42,6 @@ print("Node Count :", dev.node_count)
 print("Version    :", dev.version)
 
 # -------------------------------------------------------
-# TEACH:
-# Same class (KubernetesCluster)
-# Different data (prod vs dev)
-# Different objects
-#
 # Changing prod.name does NOT affect dev.name
 # Each object has its own independent copy of attributes
 # -------------------------------------------------------

@@ -1,9 +1,3 @@
-# demo_05_object_references.py
-# ============================================================
-# VIDEO DEMO — Part 8
-# Show: assignment does NOT copy an object,
-# it creates a second reference to the SAME object
-# ============================================================
 
 class KubernetesCluster:
 
@@ -24,8 +18,7 @@ print("cluster2.name:", cluster2.name)
 
 
 # -------------------------------------------------------
-# STEP 2: Ask the audience — "How many objects exist?"
-# Most will guess 2. Let's prove it's actually 1.
+# "How many objects exist?"
 # -------------------------------------------------------
 
 print("\nAre cluster1 and cluster2 the SAME object?")
@@ -46,21 +39,9 @@ cluster2.name = "dev"
 print("cluster1.name:", cluster1.name)   # also changes!
 print("cluster2.name:", cluster2.name)
 
-# -------------------------------------------------------
-# TEACH:
-# cluster1 and cluster2 are TWO VARIABLES pointing to
-# ONE SAME OBJECT in memory.
-#
-# Python variables store REFERENCES, not copies.
-#
-# This is like sharing a Google Doc link with a colleague —
-# you both have different links, but it's the SAME document.
-# Edit it from either link, and both see the same content.
-# -------------------------------------------------------
-
 
 # -------------------------------------------------------
-# BONUS: Show what an ACTUAL copy looks like (for contrast)
+# SEPARATE objects
 # -------------------------------------------------------
 
 print("\n--- Creating a genuinely SEPARATE object ---")
